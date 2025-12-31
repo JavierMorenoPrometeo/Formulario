@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción Rocket League - IES TechZone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="form-container">
+        <header class="tournament-header">
+            <h1>TORNEO E-SPORTS <span class="highlight">IES TECHZONE</span></h1>
+            <h2>ROCKET LEAGUE</h2>
+            
+            <div class="info-badges">
+                <span class="badge">📅 10-12 Marzo</span>
+                <span class="badge">⏰ 16:00 - 19:00</span>
+                <span class="badge">📍 Aula Informática 2</span>
+            </div>
+            
+            <p class="deadline">⚠️ Plazo de inscripción: Del 3 al 7 de marzo</p>
+        </header>
+
+        <form action="#" method="POST">
+            
+            <section class="team-section">
+                <h3>DATOS DEL EQUIPO</h3>
+                <div class="input-group">
+                    <label for="teamName">Nombre del Equipo (Obligatorio)</label>
+                    <input type="text" id="teamName" name="teamName" placeholder="Ej: Los Supersonicos" required>
+                </div>
+            </section>
+
+            <div class="players-grid">
+                
+                <section class="player-card captain">
+                    <h4>JUGADOR 1 (CAPITÁN)</h4>
+                    <div class="input-group">
+                        <label>Nombre y Apellidos</label>
+                        <input type="text" name="p1_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Curso/Clase</label>
+                        <input type="text" name="p1_class" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Nick (In-Game)</label>
+                        <input type="text" name="p1_nick" placeholder="xX_Gamer_Xx" required>
+                    </div>
+                </section>
+
+                <section class="player-card">
+                    <h4>JUGADOR 2</h4>
+                    <div class="input-group">
+                        <label>Nombre y Apellidos</label>
+                        <input type="text" name="p2_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Curso/Clase</label>
+                        <input type="text" name="p2_class" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Nick (In-Game)</label>
+                        <input type="text" name="p2_nick" required>
+                    </div>
+                </section>
+
+                <section class="player-card">
+                    <h4>JUGADOR 3</h4>
+                    <div class="input-group">
+                        <label>Nombre y Apellidos</label>
+                        <input type="text" name="p3_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Curso/Clase</label>
+                        <input type="text" name="p3_class" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Nick (In-Game)</label>
+                        <input type="text" name="p3_nick" required>
+                    </div>
+                </section>
+            </div>
+
+            <div class="rules-check">
+                <input type="checkbox" id="rules" name="rules" required>
+                <label for="rules">Aceptamos las normas básicas: <strong>Puntualidad obligatoria</strong>, respeto al rival y prohibición absoluta de trampas.</label>
+            </div>
+
+            <button type="submit" class="submit-btn">INSCRIBIR EQUIPO 🚀</button>
+        </form>
+    </div>
+
+</body>
+</html>

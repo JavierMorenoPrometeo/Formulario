@@ -1,0 +1,224 @@
+:root {
+    --rl-blue: #00a8ff;
+    --rl-orange: #ff7f00;
+    --dark-bg: #0b0d15;
+    --card-bg: #151922;
+    --text-main: #ffffff;
+    --text-dim: #a0a0a0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-main);
+    font-family: 'Rajdhani', sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 168, 255, 0.2) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(255, 127, 0, 0.2) 0%, transparent 20%);
+}
+
+.form-container {
+    background: rgba(21, 25, 34, 0.95);
+    max-width: 800px;
+    width: 100%;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 168, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de borde superior estilo Neon */
+.form-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--rl-blue), var(--rl-orange));
+}
+
+/* Header */
+.tournament-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tournament-header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.tournament-header h1 .highlight {
+    color: var(--rl-blue);
+    text-shadow: 0 0 10px var(--rl-blue);
+}
+
+.tournament-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--rl-orange);
+    font-size: 2.5rem;
+    font-style: italic;
+    text-transform: uppercase;
+    text-shadow: 0 0 15px rgba(255, 127, 0, 0.6);
+    margin-bottom: 20px;
+}
+
+.info-badges {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.deadline {
+    color: #ff4757;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Secciones del formulario */
+h3, h4 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+}
+
+.team-section {
+    margin-bottom: 30px;
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.player-card {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.player-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--rl-blue);
+}
+
+.player-card.captain {
+    border-color: var(--rl-orange);
+    position: relative;
+}
+
+.player-card.captain::after {
+    content: '👑';
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.5rem;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    background: #0b0d15;
+    border: 2px solid #2a2e38;
+    color: white;
+    border-radius: 5px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: var(--rl-blue);
+    box-shadow: 0 0 8px rgba(0, 168, 255, 0.4);
+}
+
+/* Checkbox */
+.rules-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    background: rgba(255, 71, 87, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ff4757;
+}
+
+.rules-check input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--rl-orange);
+}
+
+/* Botón */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, var(--rl-blue), #0077b6);
+    border: none;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.submit-btn:hover {
+    background: linear-gradient(45deg, var(--rl-orange), #ff9f43);
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 127, 0, 0.5);
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+    .tournament-header h1 { font-size: 1.5rem; }
+    .tournament-header h2 { font-size: 1.8rem; }
+    .players-grid { grid-template-columns: 1fr; }
+}
